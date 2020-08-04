@@ -1,1 +1,1 @@
-#Sidebar!
+[Conventions](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Conventions)

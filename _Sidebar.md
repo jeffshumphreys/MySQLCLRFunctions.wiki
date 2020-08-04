@@ -5,3 +5,5 @@
 [Durability](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Durability)
 
 [Plan](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Plan)
+
+[Development Environment](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Development-Environment)

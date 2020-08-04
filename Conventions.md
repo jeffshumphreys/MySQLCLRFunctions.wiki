@@ -22,12 +22,19 @@
     Not consistently, but at least I try to have "input", "marker", "pattern", and "sep".  One great benefit is that cut and paste validation code can be copied down.  input can be null and return null.  marker can never be null, or pattern.  marker can be non-empty whitespace but pattern cannot. "sep" is a bit of an awkwardness since it is pretty much a marker, too. Hmmmm.   Note that SQLCLR functions on the SQL side do not care one iota about the function's argument names, just types.
 ## Source Control
     git, github, free
-### Stage single files if major change(s) in them
+### Stage single files instead of all at once
+    I hate reading history in github and every file has the same comment on it.
 ### Compare with unmodified
-        Look before committing!  Very odd for me, but I hate reading history in github and every file has the same comment on it.
+        Look before committing!  This gives you an "oh yeah" moment.
+### Document all commits
+        And document them better.  For some things like typos, then "typo" or "spelling" is fine.
 ## Function documentation includes examples
     I can't remember how I would call such and such function.
 ## Try new things
     Pushes the boundaries, so don't expect code that doesn't do something risky.  Read the code before using.  I use it in DBA work, but for actual production I would have to think very carefully.  Perhaps that would be a subset.
+### Bleeding Edge
+At least for some things.
+#### SQL Server 2019 15.0.4043.16
+I know probably no one is using it, but for local databases running DBA scripts against remote servers, this is really reliable.
 ## Input validation
     Heavily!  I don't care about performance affect. Maintenance cost is a bigger deal than performance cost!

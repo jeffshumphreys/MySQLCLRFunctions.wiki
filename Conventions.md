@@ -8,8 +8,9 @@
    So "C" on the end of functions that take a character or string of characters as inputs.  Just enough information for me as the regular user to distinguish between similar functions between ones that deal with characters and treat strings as character arrays, ones that deal with strings, and ones that deal with matches.  I might add "I" for ones that deal with integers, since SQLCLR doesn't support type overloading.
 ## Title-case method names
 ## Verb-first method names
+    Not always, but when it makes sense. IsNull, for instance.  StringExtract functions don't follow this, since it would always be "Get-" or "Extract-".  Repetitive, and leaving the verb off makes it more like command English.  You might say "There!" instead of "You, sit there".
 ## Hungarian notation for class names
-    I wanted to see all the string classes together.
+    I wanted to see all the string classes together. So StringExtract, StringTest, StringReduce, etc.
 ## Over functioning
     I created an IsEmpty and IsNull and IsNullOrWhiteSpace, etc, since I see these things as documentational, rather than "string.Length != 0" or "string != null".
 ## Mirror SQL Server behavior

@@ -9,3 +9,5 @@
 [Plan](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Plan)
 
 [Development Environment](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Development-Environment)
+
+[Competitors](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Competitors)

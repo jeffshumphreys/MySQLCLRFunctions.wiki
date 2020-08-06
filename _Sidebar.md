@@ -1,4 +1,5 @@
 [Home](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki)
+
 [Purpose](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Purpose)
 
 [Conventions](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Conventions)

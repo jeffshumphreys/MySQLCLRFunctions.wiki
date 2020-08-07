@@ -11,3 +11,5 @@
 [Development Environment](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Development-Environment)
 
 [Competitors](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Competitors)
+
+[Non-Standard](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Non-Standards)

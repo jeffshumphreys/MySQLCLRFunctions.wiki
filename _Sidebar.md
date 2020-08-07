@@ -13,3 +13,5 @@
 [Competitors](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Competitors)
 
 [Non-Standard](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Non-Standards)
+
+[Dependencies](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Dependencies)

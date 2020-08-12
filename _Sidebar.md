@@ -8,6 +8,7 @@
 
 [Plan](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Plan)
 
+> [Tech to Learn](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Tech-to-Learn)
 [Development Environment](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Development-Environment)
 
 [Competitors](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Competitors)

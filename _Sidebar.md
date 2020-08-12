@@ -12,7 +12,7 @@
 
 [Competitors](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Competitors)
 
-> [Interesting](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Interesting-Projects)
+> [Interesting Repositories](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Interesting-Projects)
 
 [Non-Standard](https://github.com/jeffshumphreys/MySQLCLRFunctions/wiki/Non-Standards)
 
